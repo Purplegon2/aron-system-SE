@@ -1261,16 +1261,16 @@ Moon	"Tyrulious"
 		mareDensity     0
 		terraceProb     0
 		erosion         0
-		montesMagn      0
-		montesFreq      0
+		montesMagn      0.687
+		montesFreq      7.63
 		montesSpiky     0
 		montesFraction  0
-		dunesMagn       0
-		dunesFreq       0
+		dunesMagn       0.534
+		dunesFreq       3.82e+03
 		dunesFraction   0
-		hillsMagn       0
-		hillsFreq       0
-		hillsFraction   0
+		hillsMagn       0.0763
+		hillsFreq       76.3
+		hillsFraction   0.0687
 		hills2Fraction  0
 		riversMagn      0
 		riversFreq      0
@@ -1288,10 +1288,10 @@ Moon	"Tyrulious"
 		cracksMagn      0.1
 		cracksFreq      4.24
 		cracksOctaves   1
-		craterMagn      0
-		craterFreq      0
-		craterDensity   0
-		craterOctaves   0
+		craterMagn      0.458
+		craterFreq      25.2
+		craterDensity   0.0534
+		craterOctaves   5
 		craterRayedFactor 0
 		volcanoMagn     0
 		volcanoFreq     0
@@ -1383,7 +1383,7 @@ Moon	"Tyrulious"
 	Orbit
 	{
 		RefPlane        "Equator"
-		PeriodDays      5.97927847849
+		PeriodDays      5.97927848
 		SemiMajorAxisKm 323007.13
 		Eccentricity    0.0616698993
 		Inclination     -1.34271891
