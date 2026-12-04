@@ -1,5 +1,3 @@
-
-
 Planet	"Polion"
 {
 	ParentBody     "Hope"
