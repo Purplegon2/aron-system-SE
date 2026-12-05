@@ -2,7 +2,7 @@ Planet	"Polion"
 {
 	ParentBody     "Hope"
 	Class          "Aquaria"
-	Mass            1.48300004
+	Mass            1.18300004
 	Radius          7272.19482
 	InertiaMoment   0.332695425
 	Oblateness      0.0068702288
