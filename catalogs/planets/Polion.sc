@@ -7,9 +7,9 @@ Planet	"Polion"
 	InertiaMoment   0.332695425
 	Oblateness      0.0068702288
 	RotationPeriod  236.736
-	RotationEpoch   0
-	Obliquity       2.34645234
-	EqAscendNode    158.986341
+	RotationEpoch   1451545
+	Obliquity       -2.74809157
+	EqAscendNode    46.7175567
 
 	AlbedoBond      0.619
 	AlbedoGeom      0.36
@@ -18,15 +18,15 @@ Planet	"Polion"
 
 	Surface
 	{
-		Preset         "terra_wet_LB_green.cfg"
+		Preset         "aquaria_arid_titan2.cfg"
 		SurfStyle       0.0559
-		Randomize      (-0.528, 0.163, 0.507)
-		colorDistMagn   0.0614
+		Randomize      (-2.000, -0.046, -2.000)
+		colorDistMagn   0.351
 		colorDistFreq   1.08e+03
 		detailScale     3.28e+04
 		drivenDarkening 0
-		seaLevel        0.138
-		snowLevel       0.85
+		seaLevel        0.282
+		snowLevel       0.649
 		tropicLatitude  0
 		icecapLatitude  2
 		icecapHeight    0.543
@@ -49,26 +49,26 @@ Planet	"Polion"
 		mareFreq        5.56
 		mareDensity     0
 		terraceProb     0.434
-		erosion         0.107
-		montesMagn      0.382
-		montesFreq      412
+		erosion         0.29
+		montesMagn      0.229
+		montesFreq      30.5
 		montesSpiky     0.771
-		montesFraction  0.657
-		dunesMagn       0.0414
-		dunesFreq       56.8
-		dunesFraction   0.956
+		montesFraction  0.305
+		dunesMagn       0.03
+		dunesFreq       763
+		dunesFraction   0.634
 		hillsMagn       0.153
-		hillsFreq       153
-		hillsFraction   0.0611
-		hills2Fraction  0.534
-		riversMagn      10
-		riversFreq      7.75
+		hillsFreq       229
+		hillsFraction   0.0534
+		hills2Fraction  0.336
+		riversMagn      15.3
+		riversFreq      8.55
 		riversSin       6
 		riftsMagn       0
 		riftsFreq       3.59
 		riftsSin        4.77
-		canyonsMagn     0.0254
-		canyonsFreq     215
+		canyonsMagn     0.153
+		canyonsFreq     7.63
 		canyonsFraction 0.326
 		cracksMagn      0.117
 		cracksFreq      0.937
@@ -112,7 +112,7 @@ Planet	"Polion"
 
 	Ocean
 	{
-		Depth           2.08
+		Depth           4.26
 		Hapke           0
 		SpotBright      2
 		SpotWidth       0.05
@@ -135,12 +135,12 @@ Planet	"Polion"
 		SpotBright      2
 		SpotWidth       0.03
 		DayAmbient      0.07
-		ModulateColor  (0.516 0.462 0.115)
+		ModulateColor  (0.516 0.444 0.115)
 		ModulateBright  1.05
-		Opacity         0.58
+		Opacity         0.84
 		mainFreq        0.738
 		mainOctaves     10
-		Coverage        0.947
+		Coverage        0.985
 		stripeZones     1
 		stripeTwist     3.5
 	}
@@ -150,15 +150,15 @@ Planet	"Polion"
 	Atmosphere
 	{
 		Model          "Titan"
-		Height          691.344727
+		Height          795.725647
 		Density         6.16147089
 		Pressure        4.49789286
-		Greenhouse      15.1
-		Bright          7.63
-		Opacity         1
-		SkyLight        1.15
+		Greenhouse      17.557251
+		Bright          6.72
+		Opacity         0.687
+		SkyLight        1.07
 		Hue             -0.5
-		Saturation      0.977
+		Saturation      0.824
 
 		Composition
 		{
@@ -211,11 +211,14 @@ Planet	"Polion"
 
 	Orbit
 	{
-		RefPlane	"Equator"
-		Period		12.8523241528
-		SemiMajorAxis	5.00721601513
-		Eccentricity	0.0960883375
-		Inclination	0.0122323
+		RefPlane        "Equator"
+		Period          12.8523242
+		SemiMajorAxis   5.00721602
+		Eccentricity    0.186088338
+		Inclination     0.0122323
+		AscendingNode   -41.221374
+		ArgOfPericenter 0
+		MeanAnomaly     0
 	}
 }
 
