@@ -226,7 +226,7 @@ Moon	"Recluna"
 {
 	ParentBody     "Polion"
 	Class          "Aquaria"
-	Mass            0.00893233895
+	Mass            0.00383233903
 	Radius          1463.38
 	InertiaMoment   0.399066538
 	Oblateness     (0.007, 0.000, 0.000)
@@ -312,8 +312,8 @@ Moon	"Recluna"
 		volcanoActivity 0.0198
 		volcanoFlows    0.0763
 		volcanoRadius   0.151
-		volcanoTemp     253
-		lavaCoverTidal  0.0916
+		volcanoTemp     0
+		lavaCoverTidal  0
 		lavaCoverSun    0
 		lavaCoverYoung  0
 		BumpHeight      14.7
@@ -329,6 +329,7 @@ Moon	"Recluna"
 		SpotWidth       0.05
 		DayAmbient      0.07
 		ModulateColor  (0.219 0.200 0.191)
+		TempMapMaxTemp  5.9e+04
 	}
 
 	NoOcean         true
@@ -355,16 +356,15 @@ Moon	"Recluna"
 	Orbit
 	{
 		RefPlane        "Equator"
-		Period      	0.00281600849887
-		SemiMajorAxisKm 49123.19293
+		PeriodDays      3.13996618
+		SemiMajorAxisKm 103501.366
 		Eccentricity    0.0203225632
-		Inclination     1.32813977
+		Inclination     -2.7480916
 		AscendingNode   9.55788771
 		ArgOfPericenter 154.686429
 		MeanAnomaly     -51.9801927
 	}
 }
-
 
 
 
