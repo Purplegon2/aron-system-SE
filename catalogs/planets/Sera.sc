@@ -212,7 +212,7 @@ Planet	"Sera"
 	{
 		RefPlane        "Equator"
 		Period          0.399294856
-		SemiMajorAxis   0.494842343
+		SemiMajorAxis   0.414842343
 		Eccentricity    0
 		Inclination     0
 		AscendingNode   179.395568
