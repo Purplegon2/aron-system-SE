@@ -103,7 +103,7 @@ Planet	"Aron"
 		Height          103.577919
 		Density         1.29289997
 		Pressure        1.96460009
-		Greenhouse      41
+		Greenhouse      23
 		Bright          10
 		Opacity         1.07
 		SkyLight        3.33
@@ -369,7 +369,7 @@ Moon	"Nyx"
 		Height          95.2709732
 		Density         27.2341919
 		Pressure        0.893234682
-		Greenhouse      51.1450386
+		Greenhouse      25
 		Bright          10
 		Opacity         1
 		SkyLight        3.33
