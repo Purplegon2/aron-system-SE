@@ -233,7 +233,7 @@ Planet	"Poree"
 	{
 		RefPlane        "Equator"
 		PeriodDays      547.41616509
-		SemiMajorAxis   1.19514835899
+		SemiMajorAxis   0.91514835899
 		Eccentricity    0.057016189
 		Inclination     0
 		AscendingNode   -116.972546
