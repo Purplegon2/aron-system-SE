@@ -18,9 +18,9 @@ DwarfPlanet	"Tiecho"
 
 	Surface
 	{
-		Preset         "ferria_airless_sandy.cfg"
+		Preset         "terra_arid_default.cfg"
 		SurfStyle       0.923
-		Randomize      (0.269, 0.476, 0.834)
+		Randomize      (1.237, -0.168, 0.834)
 		colorDistMagn   0.0852
 		colorDistFreq   269
 		detailScale     8.19e+03
@@ -53,30 +53,30 @@ DwarfPlanet	"Tiecho"
 		montesMagn      0.153
 		montesFreq      2
 		montesSpiky     0
-		montesFraction  0.0534
-		dunesMagn       1
-		dunesFreq       2
-		dunesFraction   0.00763
-		hillsMagn       0.687
-		hillsFreq       4
-		hillsFraction   0
+		montesFraction  0.0153
+		dunesMagn       0
+		dunesFreq       0
+		dunesFraction   0
+		hillsMagn       0.0763
+		hillsFreq       76.3
+		hillsFraction   0.0229
 		hills2Fraction  0
 		riversMagn      0
 		riversFreq      0
 		riversSin       0
-		riftsMagn       1.53
-		riftsFreq       0.382
-		riftsSin        0.153
-		canyonsMagn     0.611
-		canyonsFreq     2
+		riftsMagn       0
+		riftsFreq       0
+		riftsSin        0
+		canyonsMagn     0.534
+		canyonsFreq     7.63
 		canyonsFraction 0
 		cracksMagn      0
 		cracksFreq      0
 		cracksOctaves   0
-		craterMagn      0.763
-		craterFreq      11.5
-		craterDensity   0.145
-		craterOctaves   16
+		craterMagn      0.534
+		craterFreq      28.2
+		craterDensity   0.282
+		craterOctaves   23
 		craterRayedFactor 0.0763
 		volcanoMagn     0
 		volcanoFreq     0
@@ -144,8 +144,8 @@ DwarfPlanet	"Tiecho"
 	Orbit
 	{
 		RefPlane        "Equator"
-		Period          90.0686227505
-		SemiMajorAxis   18.3366132205
+		Period          90.0686228
+		SemiMajorAxis   18.3366132
 		Eccentricity    0.0957781393
 		Inclination     2.74320525
 		AscendingNode   -35.460334
