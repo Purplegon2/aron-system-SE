@@ -369,7 +369,7 @@ Moon	"Nyx"
 		Height          95.2709732
 		Density         27.2341919
 		Pressure        0.893234682
-		Greenhouse      25
+		Greenhouse      35
 		Bright          10
 		Opacity         1
 		SkyLight        3.33
