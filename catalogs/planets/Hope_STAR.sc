@@ -2,8 +2,8 @@ Star	"Hope"
 {
 	ParentBody     "Hope & Fate System"
 	Class          "K0 V"
-	Luminosity      0.436
-	LumBol          0.436
+	Luminosity      0.351
+	LumBol          0.351
 	MassSol         0.76
 	Radius          542681
 	Teff            5311
