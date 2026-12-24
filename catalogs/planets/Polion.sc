@@ -212,8 +212,8 @@ Planet	"Polion"
 	Orbit
 	{
 		RefPlane        "Equator"
-		Period          12.8523242
-		SemiMajorAxis   5.00721602
+		Period          11.183
+		SemiMajorAxis   4.564
 		Eccentricity    0.186088338
 		Inclination     0.0122323
 		AscendingNode   -41.221374
