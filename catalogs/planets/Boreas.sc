@@ -172,6 +172,143 @@ Planet	"Boreas"
 	}
 }
 
+Moon	"Aeolus"
+{
+	ParentBody     "Boreas"
+	Class          "Aquaria"
+	Mass            0.0061124548
+	Radius          946.5
+	InertiaMoment   0.349012285
+	Obliquity       1.22735738
+	EqAscendNode    48.1970253
+	TidalLocked     true
+
+	AlbedoBond      0.43
+	AlbedoGeom      0.36
+	Brightness      1
+	BrightnessReal  1
+
+	Surface
+	{
+		Preset         "aquaria_airless_pluto.cfg"
+		SurfStyle       0.268
+		Randomize      (-0.371, 0.009, -0.955)
+		colorDistMagn   0.0652
+		colorDistFreq   334
+		detailScale     8.19e+03
+		drivenDarkening 0.252
+		seaLevel        0.233
+		snowLevel       2
+		tropicLatitude  1
+		icecapLatitude  1
+		icecapHeight    0
+		climatePole     0.938
+		climateTropic   0.312
+		climateEquator  0.688
+		climateSteppeMin -1
+		climateSteppeMax -1
+		climateForestMin -1
+		climateForestMax -1
+		climateGrassMin  -1
+		climateGrassMax  -1
+		humidity        0.301
+		heightTempGrad  0.625
+		beachWidth      0.00123
+		tropicWidth     0.07
+		mainFreq        1.98
+		venusFreq       0.707
+		venusMagn       0.286
+		mareFreq        1.55
+		mareDensity     0.181
+		terraceProb     0.313
+		erosion         0
+		montesMagn      0.187
+		montesFreq      114
+		montesSpiky     0.903
+		montesFraction  0.821
+		dunesMagn       0.032
+		dunesFreq       23.8
+		dunesFraction   0.783
+		hillsMagn       0.129
+		hillsFreq       64.4
+		hillsFraction   0.171
+		hills2Fraction  0.143
+		riversMagn      0
+		riversFreq      3.06
+		riversSin       3.87
+		riftsMagn       0
+		riftsFreq       2.84
+		riftsSin        5.32
+		canyonsMagn     0.584
+		canyonsFreq     0.952
+		canyonsFraction 0
+		cracksMagn      0.0649
+		cracksFreq      0.991
+		cracksOctaves   3
+		craterMagn      0.505
+		craterFreq      5.87
+		craterDensity   0.815
+		craterOctaves   20
+		craterRayedFactor 0.249
+		volcanoMagn     0.527
+		volcanoFreq     0.773
+		volcanoDensity  0.4
+		volcanoOctaves  3
+		volcanoActivity 1.34
+		volcanoFlows    0.306
+		volcanoRadius   0.5
+		volcanoTemp     327
+		lavaCoverTidal  0
+		lavaCoverSun    0
+		lavaCoverYoung  0
+		BumpHeight      20
+		DiffMapAlpha   "Ice"
+		SpecBrightWater 0.03
+		SpecBrightIce   0.03
+		RoughnessWater  0.35
+		RoughnessIce    0.45
+		SpecularScale   1
+		RoughnessBias   0.2
+		Hapke           0.5
+		SpotBright      2.5
+		SpotWidth       0.05
+		DayAmbient      0.07
+	}
+
+	NoOcean         true
+
+	NoClouds        true
+
+	NoLava          true
+
+	NoAtmosphere    true
+
+	Climate
+	{
+		GlobalWindSpeed  0
+	}
+
+	NoAurora        true
+
+	NoRings         true
+
+	NoAccretionDisk true
+
+	NoCometTail     true
+
+	Orbit
+	{
+		RefPlane        "Equator"
+		PeriodDays      4.822
+		SemiMajorAxisKm 268312
+		Eccentricity    0.0441436866
+		Inclination     1.22735738
+		AscendingNode   48.1970253
+		ArgOfPericenter 83.885069
+		MeanAnomaly     -41.4113823
+	}
+}
+
 Moon	"Setez"
 {
 	ParentBody     "Boreas"
@@ -1031,120 +1168,6 @@ DwarfMoon	"Nureru"
 		AscendingNode   -16.877982
 		ArgOfPericenter 2.039439
 		MeanAnomaly     -15.743939
-	}
-}
-
-Moon	"Loia"
-{
-	ParentBody     "Boreas"
-	Class          "Terra"
-	Mass            0.00129613482
-	Radius          755.730474
-	TidalLocked     true
-	Obliquity       26.34960165
-	EqAscendNode    130.36463798
-
-	AlbedoBond      0.536
-	AlbedoGeom      0.36
-	Brightness      1
-	BrightnessReal  1
-
-	Surface
-	{
-		Preset         "terra_wet_rusty_green_plants.cfg"
-		SurfStyle       0.525
-		Randomize      (-0.925, 0.393, -0.351)
-		colorDistMagn   0.0354
-		colorDistFreq   984.72
-		detailScale     46953.05
-		drivenDarkening 0.055
-		seaLevel        -0.727
-		snowLevel       2
-		tropicLatitude  0.437
-		humidity        0.525
-		mainFreq        1.773
-		mareFreq        0.003
-		mareDensity     0.087
-		terraceProb     0.34
-		erosion         0.329
-		riftsMagn       2.199
-		riftsFreq       3.043
-		canyonsMagn     0.397
-		canyonsFreq     721.387
-		craterMagn      0.326
-		craterFreq      15.396
-		craterDensity   0.18
-		craterOctaves   1
-		volcanoMagn     0.477
-		volcanoFreq     0.71
-		volcanoDensity  0.355
-		volcanoOctaves  2
-		volcanoActivity 2.52
-		BumpHeight      13.78
-		DiffMapAlpha   "Water"
-		SpecBrightWater 0.65
-		SpecBrightIce   0.85
-		RoughnessWater  0.35
-		RoughnessIce    0.45
-		SpecularScale   1
-		RoughnessBias   0.48
-		Hapke           0.5
-		SpotBright      2.84
-		SpotWidth       0.052
-		DayAmbient      0.07
-	}
-
-	NoAtmosphere    true
-
-	NoLava          true
-
-	Orbit
-	{
-		RefPlane        "Equator"
-		PeriodDays      28.5356909929
-		SemiMajorAxisKm 790076.021
-		Eccentricity    0.0452741329
-		Inclination     -2.48680019
-		AscendingNode   -41.50687253
-		ArgOfPericenter -14.849811
-		MeanAnomaly     149.576546
-	}
-}
-
-DwarfMoon	"Arnu"
-{
-	ParentBody     "Boreas"
-	Class          "Asteroid"
-	AsterType      "Aten"
-	Mass            1.19502160e-9
-	Radius          9.058
-	InertiaMoment   0.404223746
-	Oblateness      0.227237608
-	RotationPeriod  5.17556
-	Obliquity       15.470254
-	EqAscendNode    153.59875
-
-	AbsMagn         22.2
-	SlopeParam      0.05
-	Albedo          0.34
-	Brightness      2.72
-	BrightnessReal  1
-
-	NoOcean         true
-	NoClouds        true
-	NoLava          true
-	NoAtmosphere    true
-
-	Orbit
-	{
-		RefPlane        "Equator"
-		PeriodDays      0.566735204199
-		SemiMajorAxisKm 57939.32
-		Eccentricity    0.2925595685
-		Inclination     -0.77491
-		AscendingNode   -175.805269
-		ArgOfPericenter 90.049323
-		MeanAnomaly     -80.906282
 	}
 }
 
