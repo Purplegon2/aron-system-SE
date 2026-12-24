@@ -103,7 +103,7 @@ Planet	"Aron"
 		Height          103.577919
 		Density         1.29289997
 		Pressure        1.96460009
-		Greenhouse      23
+		Greenhouse      44
 		Bright          10
 		Opacity         1.07
 		SkyLight        3.33
@@ -188,7 +188,7 @@ Moon	"Nyx"
 	EqAscendNode    116.200196
 	TidalLocked     true
 
-	AlbedoBond      0.526
+	AlbedoBond      0.31
 	AlbedoGeom      0.36
 	Brightness      1
 	BrightnessReal  1
