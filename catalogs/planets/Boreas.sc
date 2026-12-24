@@ -343,11 +343,168 @@ Moon	"Setez"
 	}
 }
 
+Moon	"Notus"
+{
+	ParentBody     "Boreas"
+	Class          "Terra"
+	Mass            0.0037403511
+	Radius          720.5
+	InertiaMoment   0.346886963
+	Obliquity       -1.40560868
+	EqAscendNode    -176.92158
+	TidalLocked     true
+
+	AlbedoBond      0.07
+	AlbedoGeom      0.36
+	Brightness      1
+	BrightnessReal  1
+
+	Surface
+	{
+		Preset         "terra_airless_default.cfg"
+		SurfStyle       0.23
+		Randomize      (-0.599, 0.564, -0.479)
+		colorDistMagn   0.0688
+		colorDistFreq   248
+		detailScale     8.19e+03
+		drivenDarkening 0
+		seaLevel        0.211
+		snowLevel       2
+		tropicLatitude  0
+		icecapLatitude  0.568
+		icecapHeight    0.323
+		climatePole     0.938
+		climateTropic   0.312
+		climateEquator  0.688
+		climateSteppeMin -1
+		climateSteppeMax -1
+		climateForestMin -1
+		climateForestMax -1
+		climateGrassMin  -1
+		climateGrassMax  -1
+		humidity        0.366
+		heightTempGrad  0.625
+		beachWidth      0.00131
+		tropicWidth     0.07
+		mainFreq        1.93
+		venusFreq       0.726
+		venusMagn       0
+		mareFreq        1.66
+		mareDensity     0.13
+		terraceProb     0.341
+		erosion         0
+		montesMagn      0.19
+		montesFreq      143
+		montesSpiky     0.942
+		montesFraction  0.974
+		dunesMagn       0.0377
+		dunesFreq       14.5
+		dunesFraction   0.112
+		hillsMagn       0.122
+		hillsFreq       327
+		hillsFraction   0.562
+		hills2Fraction  0
+		riversMagn      57.1
+		riversFreq      2.83
+		riversSin       5.88
+		riftsMagn       59
+		riftsFreq       3.01
+		riftsSin        4.51
+		canyonsMagn     0.563
+		canyonsFreq     0.94
+		canyonsFraction 0.931
+		cracksMagn      0.0695
+		cracksFreq      1.38
+		cracksOctaves   0
+		craterMagn      0.578
+		craterFreq      7.13
+		craterDensity   0.984
+		craterOctaves   20
+		craterRayedFactor 0.177
+		volcanoMagn     0.446
+		volcanoFreq     0.799
+		volcanoDensity  0.339
+		volcanoOctaves  3
+		volcanoActivity 0.621
+		volcanoFlows    0.344
+		volcanoRadius   0.408
+		volcanoTemp     1.25e+03
+		lavaCoverTidal  0
+		lavaCoverSun    0
+		lavaCoverYoung  0
+		BumpHeight      20
+		SpecBrightWater 0
+		SpecBrightIce   0.03
+		RoughnessWater  0.35
+		RoughnessIce    0.45
+		SpecularScale   1
+		RoughnessBias   0.8
+		Hapke           1
+		SpotBright      2.5
+		SpotWidth       0.05
+		DayAmbient      0.07
+	}
+
+	NoOcean         true
+
+	NoClouds        true
+
+	NoLava          true
+
+	Atmosphere
+	{
+		Model          "Pluto"
+		Height          138.930801
+		Density         1.11757129e-06
+		Pressure        2.5645835e-07
+		Greenhouse      0.0016482108
+		Bright          0.762
+		Opacity         0
+		SkyLight        0.254
+		Hue             0.0128
+		Saturation      0.989
+
+		Composition
+		{
+			N2       	99.4
+			NH3       	0.583
+			Kr        	0.00246
+			Xe        	0.00067
+			C8H18     	0.000431
+		}
+	}
+
+	Climate
+	{
+		GlobalWindSpeed  0
+	}
+
+	NoAurora        true
+
+	NoRings         true
+
+	NoAccretionDisk true
+
+	NoCometTail     true
+
+	Orbit
+	{
+		RefPlane        "Equator"
+		PeriodDays      1.9414
+		SemiMajorAxisKm 146295
+		Eccentricity    0.0205769117
+		Inclination     -1.40560868
+		AscendingNode   -176.92158
+		ArgOfPericenter 218.641137
+		MeanAnomaly     158.703086
+	}
+}
+
 Moon	"Eurus"
 {
 	ParentBody     "Boreas"
 	Class          "Terra"
-	Mass            0.00867045364
+	Mass            0.00167045364
 	Radius          637.5
 	InertiaMoment   0.398487449
 	Oblateness      0.0110234832
