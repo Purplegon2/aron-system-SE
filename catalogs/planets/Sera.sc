@@ -211,7 +211,7 @@ Planet	"Sera"
 	Orbit
 	{
 		RefPlane        "Equator"
-		Period          0.399294856
+		Period          0.30645
 		SemiMajorAxis   0.414842343
 		Eccentricity    0
 		Inclination     0
