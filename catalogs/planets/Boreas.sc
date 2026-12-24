@@ -343,6 +343,144 @@ Moon	"Setez"
 	}
 }
 
+Moon	"Zephyrus"
+{
+	ParentBody     "Boreas"
+	Class          "Aquaria"
+	Mass            0.00645739206
+	Radius          1053
+	InertiaMoment   0.398898989
+	Oblateness      0.00158408552
+	Obliquity       -1.49819398
+	EqAscendNode    -83.7617132
+	TidalLocked     true
+
+	AlbedoBond      0.3
+	AlbedoGeom      0.36
+	Brightness      1
+	BrightnessReal  1
+
+	Surface
+	{
+		Preset         "aquaria_airless_titan.cfg"
+		SurfStyle       0.984
+		Randomize      (-0.223, 0.648, 0.949)
+		colorDistMagn   0.0521
+		colorDistFreq   81.8
+		detailScale     4.1e+03
+		drivenDarkening 0
+		seaLevel        0.223
+		snowLevel       2
+		tropicLatitude  0.955
+		icecapLatitude  1
+		icecapHeight    0
+		climatePole     0.938
+		climateTropic   0.312
+		climateEquator  0.688
+		climateSteppeMin -1
+		climateSteppeMax -1
+		climateForestMin -1
+		climateForestMax -1
+		climateGrassMin  -1
+		climateGrassMax  -1
+		humidity        0.307
+		heightTempGrad  0.625
+		beachWidth      0.000807
+		tropicWidth     0.07
+		mainFreq        1.56
+		venusFreq       0.924
+		venusMagn       0.15
+		mareFreq        0.211
+		mareDensity     0.193
+		terraceProb     0.181
+		erosion         0
+		montesMagn      0.0772
+		montesFreq      35.5
+		montesSpiky     0.952
+		montesFraction  0.0369
+		dunesMagn       0.0421
+		dunesFreq       8.15
+		dunesFraction   0.707
+		hillsMagn       0.102
+		hillsFreq       20.2
+		hillsFraction   0.00222
+		hills2Fraction  0.078
+		riversMagn      0
+		riversFreq      1.43
+		riversSin       5.2
+		riftsMagn       0
+		riftsFreq       2.2
+		riftsSin        6.26
+		canyonsMagn     0.51
+		canyonsFreq     0.335
+		canyonsFraction 0
+		cracksMagn      0.06
+		cracksFreq      0.293
+		cracksOctaves   0
+		craterMagn      0.648
+		craterFreq      2.29
+		craterDensity   0.9
+		craterOctaves   18
+		craterRayedFactor 0.155
+		volcanoMagn     0.188
+		volcanoFreq     0.894
+		volcanoDensity  0.335
+		volcanoOctaves  3
+		volcanoActivity 0.563
+		volcanoFlows    0.336
+		volcanoRadius   0.137
+		volcanoTemp     181
+		lavaCoverTidal  0
+		lavaCoverSun    0
+		lavaCoverYoung  0
+		BumpHeight      20
+		DiffMapAlpha   "Ice"
+		SpecBrightWater 0.03
+		SpecBrightIce   0.03
+		RoughnessWater  0.35
+		RoughnessIce    0.45
+		SpecularScale   1
+		RoughnessBias   0.2
+		Hapke           0.5
+		SpotBright      2.5
+		SpotWidth       0.05
+		DayAmbient      0.07
+	}
+
+	NoOcean         true
+
+	NoClouds        true
+
+	NoLava          true
+
+	NoAtmosphere    true
+
+	Climate
+	{
+		GlobalWindSpeed  0
+	}
+
+	NoAurora        true
+
+	NoRings         true
+
+	NoAccretionDisk true
+
+	NoCometTail     true
+
+	Orbit
+	{
+		RefPlane        "Equator"
+		PeriodDays      1.0457
+		SemiMajorAxisKm 96848
+		Eccentricity    0.00346927819
+		Inclination     -1.49819398
+		AscendingNode   -83.7617132
+		ArgOfPericenter -105.830388
+		MeanAnomaly     -60.6135149
+	}
+}
+
 Moon	"Notus"
 {
 	ParentBody     "Boreas"
