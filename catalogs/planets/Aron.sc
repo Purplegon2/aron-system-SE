@@ -8,8 +8,8 @@ Barycenter	"Aron System Barycenter"
 	Orbit
 	{
 		RefPlane        "Equator"
-		Period          0.584536823029
-		SemiMajorAxis   0.55237932524
+		Period          0.51054
+		SemiMajorAxis   0.583
 		Eccentricity    0.0110883375
 		Inclination     0.634491329
 		AscendingNode   161.116099
