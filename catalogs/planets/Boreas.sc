@@ -2,7 +2,7 @@ Planet	"Boreas"
 {
 	ParentBody     "Hope"
 	Class          "Neptune"
-	Mass            8.0343729
+	Mass            11.02
 	Radius          21293.3652
 	InertiaMoment   0.238852918
 	RotationPeriod  11.2857048
@@ -340,6 +340,143 @@ Moon	"Setez"
 		AscendingNode   167.422414
 		ArgOfPericenter -179.217414
 		MeanAnomaly     -0.804712577
+	}
+}
+
+Moon	"Eurus"
+{
+	ParentBody     "Boreas"
+	Class          "Terra"
+	Mass            0.00867045364
+	Radius          637.5
+	InertiaMoment   0.398487449
+	Oblateness      0.0110234832
+	Obliquity       -0.101032106
+	EqAscendNode    106.546272
+	TidalLocked     true
+
+	AlbedoBond      0.3
+	AlbedoGeom      0.36
+	Brightness      1
+	BrightnessReal  1
+
+	Surface
+	{
+		Preset         "terra_airless_default.cfg"
+		SurfStyle       0.116
+		Randomize      (0.251, -0.919, 0.308)
+		colorDistMagn   0.0703
+		colorDistFreq   48
+		detailScale     2.05e+03
+		drivenDarkening 0
+		seaLevel        0.212
+		snowLevel       2
+		tropicLatitude  0.525
+		icecapLatitude  2
+		icecapHeight    0.495
+		climatePole     0.938
+		climateTropic   0.312
+		climateEquator  0.688
+		climateSteppeMin -1
+		climateSteppeMax -1
+		climateForestMin -1
+		climateForestMax -1
+		climateGrassMin  -1
+		climateGrassMax  -1
+		humidity        0.325
+		heightTempGrad  0.625
+		beachWidth      0.00106
+		tropicWidth     0.07
+		mainFreq        1.64
+		venusFreq       0.465
+		venusMagn       0
+		mareFreq        0
+		mareDensity     0.187
+		terraceProb     0.148
+		erosion         0
+		montesMagn      0.0564
+		montesFreq      23.1
+		montesSpiky     0.991
+		montesFraction  0.531
+		dunesMagn       0.0531
+		dunesFreq       3.54
+		dunesFraction   0.32
+		hillsMagn       0.128
+		hillsFreq       54.5
+		hillsFraction   0.181
+		hills2Fraction  0
+		riversMagn      61.6
+		riversFreq      3.75
+		riversSin       5.06
+		riftsMagn       55.2
+		riftsFreq       2.73
+		riftsSin        4.81
+		canyonsMagn     0.553
+		canyonsFreq     0.107
+		canyonsFraction 0.501
+		cracksMagn      0.0396
+		cracksFreq      0.23
+		cracksOctaves   0
+		craterMagn      0.541
+		craterFreq      1.27
+		craterDensity   0.875
+		craterOctaves   17
+		craterRayedFactor 0.129
+		volcanoMagn     0.147
+		volcanoFreq     0.68
+		volcanoDensity  0.213
+		volcanoOctaves  3
+		volcanoActivity 0.271
+		volcanoFlows    0.295
+		volcanoRadius   0.132
+		volcanoTemp     935
+		lavaCoverTidal  0
+		lavaCoverSun    0
+		lavaCoverYoung  0
+		BumpHeight      20
+		SpecBrightWater 0
+		SpecBrightIce   0.03
+		RoughnessWater  0.35
+		RoughnessIce    0.45
+		SpecularScale   1
+		RoughnessBias   0.8
+		Hapke           1
+		SpotBright      2.5
+		SpotWidth       0.05
+		DayAmbient      0.07
+	}
+
+	NoOcean         true
+
+	NoClouds        true
+
+	NoLava          true
+
+	NoAtmosphere    true
+
+	Climate
+	{
+		GlobalWindSpeed  0
+	}
+
+	NoAurora        true
+
+	NoRings         true
+
+	NoAccretionDisk true
+
+	NoCometTail     true
+
+	Orbit
+	{
+		RefPlane        "Equator"
+		PeriodDays      3.2845
+		SemiMajorAxisKm 207716
+		Eccentricity    0.000319800978
+		Inclination     -0.101032106
+		AscendingNode   106.546272
+		ArgOfPericenter 60.4525195
+		MeanAnomaly     58.0788246
 	}
 }
 
