@@ -162,8 +162,8 @@ Planet	"Boreas"
 	Orbit
 	{
 		RefPlane        "Equator"
-		Period          3521.97432127
-		SemiMajorAxis   211.251025851
+		Period          1595.6
+		SemiMajorAxis   124.62301
 		Eccentricity    0.1758284087
 		Inclination     3.61741774
 		AscendingNode   -140.822219
@@ -175,35 +175,35 @@ Planet	"Boreas"
 Moon	"Setez"
 {
 	ParentBody     "Boreas"
-	Class          "Terra"
-	Mass            0.00382062187
-	Radius          1203.70227
-	InertiaMoment   0.397442311
-	Obliquity       0.320028633
-	EqAscendNode    20.9782623
+	Class          "Aquaria"
+	Mass            0.0184279819
+	Radius          2189.5
+	InertiaMoment   0.371195316
+	Obliquity       -0.353075193
+	EqAscendNode    167.422414
 	TidalLocked     true
 
-	AlbedoBond      0.3
+	AlbedoBond      0.43
 	AlbedoGeom      0.36
-	Brightness      0.84
-	BrightnessReal  0.534
+	Brightness      1
+	BrightnessReal  1
 
 	Surface
 	{
-		Preset         "terra_airless_io2.cfg"
-		SurfStyle       0.444
-		Randomize      (0.995, -0.212, 0.245)
-		colorDistMagn   0.0654
-		colorDistFreq   122
-		detailScale     4.1e+03
-		drivenDarkening 0
-		seaLevel        0.258
+		Preset         "aquaria_airless_pluto.cfg"
+		SurfStyle       0.55
+		Randomize      (-0.836, 0.923, -0.874)
+		colorDistMagn   0.0506
+		colorDistFreq   267
+		detailScale     8.19e+03
+		drivenDarkening 0.341
+		seaLevel        0.122
 		snowLevel       2
-		tropicLatitude  0.428
-		icecapLatitude  1
-		icecapHeight    0
+		tropicLatitude  0.105
+		icecapLatitude  0.659
+		icecapHeight    0.164
 		climatePole     0.938
-		climateTropic   0.313
+		climateTropic   0.312
 		climateEquator  0.688
 		climateSteppeMin -1
 		climateSteppeMax -1
@@ -211,64 +211,65 @@ Moon	"Setez"
 		climateForestMax -1
 		climateGrassMin  -1
 		climateGrassMax  -1
-		humidity        0.154
+		humidity        0.422
 		heightTempGrad  0.625
-		beachWidth      0.00102
+		beachWidth      0.00145
 		tropicWidth     0.07
-		mainFreq        1.87
-		venusFreq       1.76
+		mainFreq        1.81
+		venusFreq       0.605
 		venusMagn       0
-		mareFreq        0.524
-		mareDensity     0.164
-		terraceProb     0.15
+		mareFreq        0.86
+		mareDensity     0.148
+		terraceProb     0.102
 		erosion         0
-		montesMagn      0.0461
-		montesFreq      70
-		montesSpiky     0.862
-		montesFraction  0.0802
-		dunesMagn       0.0344
-		dunesFreq       9.09
-		dunesFraction   0.16
-		hillsMagn       0.121
-		hillsFreq       152
-		hillsFraction   0.713
-		hills2Fraction  0
-		riversMagn      65.8
-		riversFreq      3.23
-		riversSin       7.36
-		riftsMagn       63.2
-		riftsFreq       2.69
-		riftsSin        4.74
-		canyonsMagn     0.47
-		canyonsFreq     0.375
-		canyonsFraction 0.319
-		cracksMagn      0.0368
-		cracksFreq      0.261
-		cracksOctaves   0
-		craterMagn      0.559
-		craterFreq      3.2
-		craterDensity   0.851
+		montesMagn      0.0882
+		montesFreq      75
+		montesSpiky     0.968
+		montesFraction  0.192
+		dunesMagn       0.0362
+		dunesFreq       20.7
+		dunesFraction   0.261
+		hillsMagn       0.127
+		hillsFreq       53.9
+		hillsFraction   0.754
+		hills2Fraction  0.208
+		riversMagn      0
+		riversFreq      3.01
+		riversSin       6.42
+		riftsMagn       0
+		riftsFreq       2.54
+		riftsSin        6.73
+		canyonsMagn     0.564
+		canyonsFreq     0.673
+		canyonsFraction 0
+		cracksMagn      0.0554
+		cracksFreq      0.781
+		cracksOctaves   2
+		craterMagn      0.556
+		craterFreq      4.71
+		craterDensity   0.887
 		craterOctaves   19
-		craterRayedFactor 0.224
-		volcanoMagn     0.217
-		volcanoFreq     0.841
-		volcanoDensity  0.373
+		craterRayedFactor 0.198
+		volcanoMagn     0.326
+		volcanoFreq     0.654
+		volcanoDensity  0.4
 		volcanoOctaves  3
-		volcanoActivity 1
-		volcanoFlows    0.377
-		volcanoRadius   0.155
-		volcanoTemp     1.04e+03
+		volcanoActivity 1.4
+		volcanoFlows    0.206
+		volcanoRadius   0.207
+		volcanoTemp     230
 		lavaCoverTidal  0
 		lavaCoverSun    0
 		lavaCoverYoung  0
 		BumpHeight      20
-		SpecBrightWater 0
+		DiffMapAlpha   "Ice"
+		SpecBrightWater 0.03
 		SpecBrightIce   0.03
 		RoughnessWater  0.35
 		RoughnessIce    0.45
 		SpecularScale   1
-		RoughnessBias   0.8
-		Hapke           1
+		RoughnessBias   0.2
+		Hapke           0.5
 		SpotBright      2.5
 		SpotWidth       0.05
 		DayAmbient      0.07
@@ -276,11 +277,45 @@ Moon	"Setez"
 
 	NoOcean         true
 
-	NoClouds        true
+	Clouds
+	{
+		Height          19.5
+		Velocity        87.5
+		BumpHeight      2.89
+		Hapke           0
+		SpotBright      2
+		SpotWidth       0.03
+		DayAmbient      0.07
+		ModulateBright  3.03
+		Opacity         0.0611
+		mainFreq        0.793
+		mainOctaves     10
+		Coverage        0.0916
+		stripeZones     2.28
+		stripeTwist     0.183
+	}
 
 	NoLava          true
 
-	NoAtmosphere    true
+	Atmosphere
+	{
+		Model          "Earth"
+		Height          33.6292801
+		Density         2.09223611e-10
+		Pressure        3.54501685e-06
+		Greenhouse      0.763358772
+		Bright          1.83
+		Opacity         0
+		SkyLight        0.375
+		Hue             -0.00382
+		Saturation      0.656
+
+		Composition
+		{
+			N2        	92
+			O2        	6.8
+		}
+	}
 
 	Climate
 	{
@@ -298,13 +333,13 @@ Moon	"Setez"
 	Orbit
 	{
 		RefPlane        "Equator"
-		PeriodDays      13.8730720399
-		SemiMajorAxisKm 488544.189
-		Eccentricity    0.0458015267
-		Inclination     -353
-		AscendingNode   20.9782623
-		ArgOfPericenter -166.397051
-		MeanAnomaly     7.02953012
+		PeriodDays      50.611
+		SemiMajorAxisKm 1786234
+		Eccentricity    0.0219400434
+		Inclination     28.0313
+		AscendingNode   167.422414
+		ArgOfPericenter -179.217414
+		MeanAnomaly     -0.804712577
 	}
 }
 
