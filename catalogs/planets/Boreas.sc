@@ -484,7 +484,7 @@ Moon	"Zephyrus"
 {
 	ParentBody     "Boreas"
 	Class          "Aquaria"
-	Mass            0.00645739206
+	Mass            0.002045739213
 	Radius          1053
 	InertiaMoment   0.398898989
 	Oblateness      0.00158408552
@@ -499,7 +499,7 @@ Moon	"Zephyrus"
 
 	Surface
 	{
-		Preset         "aquaria_airless_titan.cfg"
+		Preset         "aquaria_airless_default.cfg"
 		SurfStyle       0.984
 		Randomize      (-0.223, 0.648, 0.949)
 		colorDistMagn   0.0521
