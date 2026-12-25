@@ -313,10 +313,10 @@ Moon	"Setez"
 {
 	ParentBody     "Boreas"
 	Class          "Aquaria"
-	Mass            0.0184279819
+	Mass            0.0184279811
 	Radius          2189.5
 	InertiaMoment   0.371195316
-	Obliquity       -0.353075193
+	Obliquity       28.0313
 	EqAscendNode    167.422414
 	TidalLocked     true
 
@@ -380,7 +380,7 @@ Moon	"Setez"
 		canyonsFreq     0.673
 		canyonsFraction 0
 		cracksMagn      0.0554
-		cracksFreq      0.781
+		cracksFreq      0.687
 		cracksOctaves   2
 		craterMagn      0.556
 		craterFreq      4.71
@@ -398,6 +398,12 @@ Moon	"Setez"
 		lavaCoverTidal  0
 		lavaCoverSun    0
 		lavaCoverYoung  0
+		stripeZones     2.28
+		stripeTwist     0.183
+		cycloneMagn     2.46
+		cycloneFreq     0.806
+		cycloneDensity  0.234
+		cycloneOctaves  3
 		BumpHeight      20
 		DiffMapAlpha   "Ice"
 		SpecBrightWater 0.03
@@ -416,7 +422,7 @@ Moon	"Setez"
 
 	Clouds
 	{
-		Height          19.5
+		Height          15.8
 		Velocity        87.5
 		BumpHeight      2.89
 		Hapke           0
@@ -424,10 +430,10 @@ Moon	"Setez"
 		SpotWidth       0.03
 		DayAmbient      0.07
 		ModulateBright  3.03
-		Opacity         0.0611
+		Opacity         0.183
 		mainFreq        0.793
 		mainOctaves     10
-		Coverage        0.0916
+		Coverage        0.16
 		stripeZones     2.28
 		stripeTwist     0.183
 	}
@@ -437,15 +443,15 @@ Moon	"Setez"
 	Atmosphere
 	{
 		Model          "Earth"
-		Height          33.6292801
-		Density         2.09223611e-10
-		Pressure        3.54501685e-06
-		Greenhouse      0.763358772
+		Height          147.210556
+		Density         4.37745165e-08
+		Pressure        0.0469629876
+		Greenhouse      9.16030502
 		Bright          1.83
 		Opacity         0
 		SkyLight        0.375
-		Hue             -0.00382
-		Saturation      0.656
+		Hue             0.00382
+		Saturation      0.87
 
 		Composition
 		{
@@ -470,8 +476,8 @@ Moon	"Setez"
 	Orbit
 	{
 		RefPlane        "Equator"
-		PeriodDays      28.946
-		SemiMajorAxisKm 886234
+		PeriodDays      50.611
+		SemiMajorAxisKm 1786234
 		Eccentricity    0.0219400434
 		Inclination     28.0313
 		AscendingNode   167.422414
