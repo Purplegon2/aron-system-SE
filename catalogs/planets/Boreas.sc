@@ -622,7 +622,7 @@ Moon	"Notus"
 {
 	ParentBody     "Boreas"
 	Class          "Terra"
-	Mass            0.0037403511
+	Mass            0.00064035118
 	Radius          720.5
 	InertiaMoment   0.346886963
 	Obliquity       -1.40560868
@@ -669,15 +669,15 @@ Moon	"Notus"
 		terraceProb     0.341
 		erosion         0
 		montesMagn      0.19
-		montesFreq      143
-		montesSpiky     0.942
-		montesFraction  0.974
+		montesFreq      45.8
+		montesSpiky     0.0763
+		montesFraction  0.13
 		dunesMagn       0.0377
 		dunesFreq       14.5
 		dunesFraction   0.112
 		hillsMagn       0.122
 		hillsFreq       327
-		hillsFraction   0.562
+		hillsFraction   0.374
 		hills2Fraction  0
 		riversMagn      57.1
 		riversFreq      2.83
@@ -696,13 +696,13 @@ Moon	"Notus"
 		craterDensity   0.984
 		craterOctaves   20
 		craterRayedFactor 0.177
-		volcanoMagn     0.446
-		volcanoFreq     0.799
+		volcanoMagn     0
+		volcanoFreq     0
 		volcanoDensity  0.339
 		volcanoOctaves  3
 		volcanoActivity 0.621
 		volcanoFlows    0.344
-		volcanoRadius   0.408
+		volcanoRadius   0
 		volcanoTemp     1.25e+03
 		lavaCoverTidal  0
 		lavaCoverSun    0
@@ -731,7 +731,7 @@ Moon	"Notus"
 		Model          "Pluto"
 		Height          138.930801
 		Density         1.11757129e-06
-		Pressure        2.5645835e-07
+		Pressure        7.28778275e-07
 		Greenhouse      0.0016482108
 		Bright          0.762
 		Opacity         0
@@ -741,7 +741,7 @@ Moon	"Notus"
 
 		Composition
 		{
-			N2       	99.4
+			N2        	99.4
 			NH3       	0.583
 			Kr        	0.00246
 			Xe        	0.00067
@@ -779,7 +779,7 @@ Moon	"Eurus"
 {
 	ParentBody     "Boreas"
 	Class          "Terra"
-	Mass            0.00167045364
+	Mass            0.00047045364
 	Radius          637.5
 	InertiaMoment   0.398487449
 	Oblateness      0.0110234832
