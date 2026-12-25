@@ -176,7 +176,7 @@ Moon	"Aeolus"
 {
 	ParentBody     "Boreas"
 	Class          "Aquaria"
-	Mass            0.001511245492
+	Mass            0.001411245492
 	Radius          946.5
 	InertiaMoment   0.349012285
 	Obliquity       1.22735738
@@ -313,10 +313,10 @@ Moon	"Setez"
 {
 	ParentBody     "Boreas"
 	Class          "Aquaria"
-	Mass            0.0184279811
+	Mass            0.0184279819
 	Radius          2189.5
 	InertiaMoment   0.371195316
-	Obliquity       28.0313
+	Obliquity       -0.353075193
 	EqAscendNode    167.422414
 	TidalLocked     true
 
@@ -380,7 +380,7 @@ Moon	"Setez"
 		canyonsFreq     0.673
 		canyonsFraction 0
 		cracksMagn      0.0554
-		cracksFreq      0.687
+		cracksFreq      0.781
 		cracksOctaves   2
 		craterMagn      0.556
 		craterFreq      4.71
@@ -398,12 +398,6 @@ Moon	"Setez"
 		lavaCoverTidal  0
 		lavaCoverSun    0
 		lavaCoverYoung  0
-		stripeZones     2.28
-		stripeTwist     0.183
-		cycloneMagn     2.46
-		cycloneFreq     0.806
-		cycloneDensity  0.234
-		cycloneOctaves  3
 		BumpHeight      20
 		DiffMapAlpha   "Ice"
 		SpecBrightWater 0.03
@@ -628,7 +622,7 @@ Moon	"Notus"
 {
 	ParentBody     "Boreas"
 	Class          "Terra"
-	Mass            0.00064035118
+	Mass            0.00063035118
 	Radius          720.5
 	InertiaMoment   0.346886963
 	Obliquity       -1.40560868
@@ -785,7 +779,7 @@ Moon	"Eurus"
 {
 	ParentBody     "Boreas"
 	Class          "Terra"
-	Mass            0.00047045364
+	Mass            0.00045045364
 	Radius          637.5
 	InertiaMoment   0.398487449
 	Oblateness      0.0110234832
