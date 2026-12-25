@@ -476,8 +476,8 @@ Moon	"Setez"
 	Orbit
 	{
 		RefPlane        "Equator"
-		PeriodDays      50.611
-		SemiMajorAxisKm 1786234
+		PeriodDays      28.946
+		SemiMajorAxisKm 886234
 		Eccentricity    0.0219400434
 		Inclination     28.0313
 		AscendingNode   167.422414
