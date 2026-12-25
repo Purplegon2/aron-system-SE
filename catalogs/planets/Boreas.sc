@@ -176,7 +176,7 @@ Moon	"Aeolus"
 {
 	ParentBody     "Boreas"
 	Class          "Aquaria"
-	Mass            0.0061124548
+	Mass            0.001511245492
 	Radius          946.5
 	InertiaMoment   0.349012285
 	Obliquity       1.22735738
@@ -190,7 +190,7 @@ Moon	"Aeolus"
 
 	Surface
 	{
-		Preset         "aquaria_airless_pluto.cfg"
+		Preset         "aquaria_arid_default.cfg"
 		SurfStyle       0.268
 		Randomize      (-0.371, 0.009, -0.955)
 		colorDistMagn   0.0652
@@ -242,8 +242,8 @@ Moon	"Aeolus"
 		canyonsMagn     0.584
 		canyonsFreq     0.952
 		canyonsFraction 0
-		cracksMagn      0.0649
-		cracksFreq      0.991
+		cracksMagn      0.01
+		cracksFreq      0.687
 		cracksOctaves   3
 		craterMagn      0.505
 		craterFreq      5.87
