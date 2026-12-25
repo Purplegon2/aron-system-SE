@@ -313,10 +313,10 @@ Moon	"Setez"
 {
 	ParentBody     "Boreas"
 	Class          "Aquaria"
-	Mass            0.0184279819
+	Mass            0.0184279811
 	Radius          2189.5
 	InertiaMoment   0.371195316
-	Obliquity       -0.353075193
+	Obliquity       28.0313
 	EqAscendNode    167.422414
 	TidalLocked     true
 
@@ -327,7 +327,7 @@ Moon	"Setez"
 
 	Surface
 	{
-		Preset         "aquaria_airless_pluto.cfg"
+		Preset         "aquaria_airless_white2.cfg"
 		SurfStyle       0.55
 		Randomize      (-0.836, 0.923, -0.874)
 		colorDistMagn   0.0506
@@ -339,9 +339,9 @@ Moon	"Setez"
 		tropicLatitude  0.105
 		icecapLatitude  0.659
 		icecapHeight    0.164
-		climatePole     0.938
+		climatePole     0.626
 		climateTropic   0.312
-		climateEquator  0.688
+		climateEquator  0.328
 		climateSteppeMin -1
 		climateSteppeMax -1
 		climateForestMin -1
@@ -354,11 +354,11 @@ Moon	"Setez"
 		tropicWidth     0.07
 		mainFreq        1.81
 		venusFreq       0.605
-		venusMagn       0
-		mareFreq        0.86
-		mareDensity     0.148
+		venusMagn       0.0763
+		mareFreq        0.504
+		mareDensity     0.206
 		terraceProb     0.102
-		erosion         0
+		erosion         0.0305
 		montesMagn      0.0882
 		montesFreq      75
 		montesSpiky     0.968
@@ -379,25 +379,31 @@ Moon	"Setez"
 		canyonsMagn     0.564
 		canyonsFreq     0.673
 		canyonsFraction 0
-		cracksMagn      0.0554
-		cracksFreq      0.781
-		cracksOctaves   2
-		craterMagn      0.556
-		craterFreq      4.71
+		cracksMagn      0.0763
+		cracksFreq      1.72
+		cracksOctaves   0
+		craterMagn      0
+		craterFreq      0
 		craterDensity   0.887
 		craterOctaves   19
 		craterRayedFactor 0.198
 		volcanoMagn     0.326
-		volcanoFreq     0.654
-		volcanoDensity  0.4
-		volcanoOctaves  3
+		volcanoFreq     0
+		volcanoDensity  0
+		volcanoOctaves  0
 		volcanoActivity 1.4
-		volcanoFlows    0.206
-		volcanoRadius   0.207
-		volcanoTemp     230
+		volcanoFlows    0
+		volcanoRadius   0
+		volcanoTemp     0
 		lavaCoverTidal  0
 		lavaCoverSun    0
 		lavaCoverYoung  0
+		stripeZones     2.28
+		stripeTwist     0.183
+		cycloneMagn     2.46
+		cycloneFreq     0.806
+		cycloneDensity  0.234
+		cycloneOctaves  4
 		BumpHeight      20
 		DiffMapAlpha   "Ice"
 		SpecBrightWater 0.03
@@ -416,7 +422,7 @@ Moon	"Setez"
 
 	Clouds
 	{
-		Height          15.8
+		Height          18.2
 		Velocity        87.5
 		BumpHeight      2.89
 		Hapke           0
@@ -437,11 +443,11 @@ Moon	"Setez"
 	Atmosphere
 	{
 		Model          "Earth"
-		Height          147.210556
+		Height          157.933151
 		Density         4.37745165e-08
 		Pressure        0.0469629876
 		Greenhouse      9.16030502
-		Bright          1.83
+		Bright          3.51
 		Opacity         0
 		SkyLight        0.375
 		Hue             0.00382
